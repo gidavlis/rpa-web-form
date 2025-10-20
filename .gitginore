@@ -1,0 +1,12 @@
+# Ignorar ambiente virtual
+.venv/
+venv/
+
+# Ignorar cache e arquivos temporários
+__pycache__/
+*.pyc
+*.log
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
