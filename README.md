@@ -24,7 +24,7 @@ Este projeto demonstra a criação de um **robô RPA (Robotic Process Automation
 
 ##  Objetivo
 
-Aplicar na prática os fundamentos de **automação RPA com Python**, simulando o funcionamento de ferramentas corporativas como **UiPath**, **Power Automate** e **AI Builder**.  
+Aplicar na prática os fundamentos de **automação RPA com Python**, desenvolvendo robôs capazes de interagir com páginas web e automatizar tarefas repetitivas de forma inteligente.
 
 Este projeto faz parte do meu cronograma de estudos **“Desenvolvedor Full Stack com IA Aplicada”**, com foco em **automação inteligente** e **integração com IA**.  
 
